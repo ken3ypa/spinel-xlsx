@@ -1,0 +1,5 @@
+cli_inspect: ok
+cli_diff: ok
+cli_textconv: ok
+cli_convert: ok
+cli_audit: ok

@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a parsing, writing, or CLI bug
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened vs what you expected?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Ruby snippet or CLI command that reproduces the issue
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Runtime version
+      placeholder: Spinel / CRuby version and OS
+    validations:
+      required: true
